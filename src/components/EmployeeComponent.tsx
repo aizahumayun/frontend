@@ -10,7 +10,6 @@ const EmployeeComponent = () => {
   const [editingEmployee, setEditingEmployee] = useState<EmployeeType | null>(null);
 
   const API_URL = "http://localhost:3000/employees";
-
   // Fetch all employees
   const fetchEmployees = async () => {
     setLoading(true);
