@@ -1,4 +1,3 @@
-import React from 'react'
 import type { EmployeeType } from '../types/types'
 
 interface EmployeeListProps {

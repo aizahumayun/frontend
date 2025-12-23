@@ -1,4 +1,3 @@
-import React from "react";
 import type { EmployeeType } from "../types/types";
 import { useForm } from "react-hook-form";
 import type { SubmitHandler } from "react-hook-form";
